@@ -1,4 +1,4 @@
-#  
+#  bridger western Scripts vip offers the most advanced bridger western Script, with silent aim and no clip. Perfect for dominating any match.
 
 
 
